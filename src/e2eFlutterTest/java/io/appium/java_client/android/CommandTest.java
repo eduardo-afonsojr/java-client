@@ -79,7 +79,7 @@ class CommandTest extends BaseFlutterTest {
                 .setScrollView(AppiumBy.flutterType("Scrollable"))
                 .setMaxScrolls(30)
                 .setDelta(30)
-                // 35 ms, what the test sent before the duration was converted to milliseconds
+                // The drag duration has to be greater than 33 ms
                 .setDragDuration(Duration.ofMillis(35))
                 .setSettleBetweenScrollsTimeout(5000);
 

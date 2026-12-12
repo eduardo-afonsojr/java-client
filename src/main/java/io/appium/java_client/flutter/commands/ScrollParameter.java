@@ -25,6 +25,10 @@ public class ScrollParameter extends FlutterCommandParameter {
     private Integer delta;
     private Integer maxScrolls;
     private Integer settleBetweenScrollsTimeout;
+    /**
+     * How long each drag of the scroll lasts. It is sent in whole milliseconds, so a fraction of a
+     * millisecond is dropped.
+     */
     private Duration dragDuration;
 
     private ScrollParameter() {
